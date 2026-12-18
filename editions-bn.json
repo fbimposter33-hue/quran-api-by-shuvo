@@ -1,0 +1,102 @@
+{
+ "ben_muhiuddinkhan": {
+  "name": "ben-muhiuddinkhan",
+  "author": "Muhiuddin Khan",
+  "language": "Bengali",
+  "direction": "ltr",
+  "source": "http://tanzil.net",
+  "comments": "",
+  "link": "https://cdn.jsdelivr.net/gh/fbimposter33-hue/quran-api-by-shuvo@1/editions/ben-muhiuddinkhan.json",
+  "linkmin": "https://cdn.jsdelivr.net/gh/fbimposter33-hue/quran-api-by-shuvo@1/editions/ben-muhiuddinkhan.min.json"
+ },
+ "ben_muhiuddinkhan_la": {
+  "name": "ben-muhiuddinkhan-la",
+  "author": "Muhiuddin Khan",
+  "language": "Bengali",
+  "direction": "ltr",
+  "source": "http://tanzil.net",
+  "comments": "",
+  "link": "https://cdn.jsdelivr.net/gh/fbimposter33-hue/quran-api-by-shuvo@1/editions/ben-muhiuddinkhan-la.json",
+  "linkmin": "https://cdn.jsdelivr.net/gh/fbimposter33-hue/quran-api-by-shuvo@1/editions/ben-muhiuddinkhan-la.min.json"
+ },
+ "ben_muhiuddinkhan_lad": {
+  "name": "ben-muhiuddinkhan-lad",
+  "author": "Muhiuddin Khan",
+  "language": "Bengali",
+  "direction": "ltr",
+  "source": "http://tanzil.net",
+  "comments": "",
+  "link": "https://cdn.jsdelivr.net/gh/fbimposter33-hue/quran-api-by-shuvo@1/editions/ben-muhiuddinkhan-lad.json",
+  "linkmin": "https://cdn.jsdelivr.net/gh/fbimposter33-hue/quran-api-by-shuvo@1/editions/ben-muhiuddinkhan-lad.min.json"
+ },
+ "ben_zohurulhoque": {
+  "name": "ben-zohurulhoque",
+  "author": "Zohurul Hoque",
+  "language": "Bengali",
+  "direction": "ltr",
+  "source": "http://tanzil.net",
+  "comments": "",
+  "link": "https://cdn.jsdelivr.net/gh/fbimposter33-hue/quran-api-by-shuvo@1/editions/ben-zohurulhoque.json",
+  "linkmin": "https://cdn.jsdelivr.net/gh/fbimposter33-hue/quran-api-by-shuvo@1/editions/ben-zohurulhoque.min.json"
+ },
+ "ben_zohurulhoque_la": {
+  "name": "ben-zohurulhoque-la",
+  "author": "Zohurul Hoque",
+  "language": "Bengali",
+  "direction": "ltr",
+  "source": "http://tanzil.net",
+  "comments": "",
+  "link": "https://cdn.jsdelivr.net/gh/fbimposter33-hue/quran-api-by-shuvo@1/editions/ben-zohurulhoque-la.json",
+  "linkmin": "https://cdn.jsdelivr.net/gh/fbimposter33-hue/quran-api-by-shuvo@1/editions/ben-zohurulhoque-la.min.json"
+ },
+ "ben_zohurulhoque_lad": {
+  "name": "ben-zohurulhoque-lad",
+  "author": "Zohurul Hoque",
+  "language": "Bengali",
+  "direction": "ltr",
+  "source": "http://tanzil.net",
+  "comments": "",
+  "link": "https://cdn.jsdelivr.net/gh/fbimposter33-hue/quran-api-by-shuvo@1/editions/ben-zohurulhoque-lad.json",
+  "linkmin": "https://cdn.jsdelivr.net/gh/fbimposter33-hue/quran-api-by-shuvo@1/editions/ben-zohurulhoque-lad.min.json"
+ },
+ "ben_abubakrzakaria": {
+  "name": "ben-abubakrzakaria",
+  "author": "Abu Bakr Zakaria",
+  "language": "Bengali",
+  "direction": "ltr",
+  "source": "https://qurancomplex.gov.sa/",
+  "comments": "",
+  "link": "https://cdn.jsdelivr.net/gh/fbimposter33-hue/quran-api-by-shuvo@1/editions/ben-abubakrzakaria.json",
+  "linkmin": "https://cdn.jsdelivr.net/gh/fbimposter33-hue/quran-api-by-shuvo@1/editions/ben-abubakrzakaria.min.json"
+ },
+ "ben_abubakrzakaria_la": {
+  "name": "ben-abubakrzakaria-la",
+  "author": "Abu Bakr Zakaria",
+  "language": "Bengali",
+  "direction": "ltr",
+  "source": "https://qurancomplex.gov.sa/",
+  "comments": "",
+  "link": "https://cdn.jsdelivr.net/gh/fbimposter33-hue/quran-api-by-shuvo@1/editions/ben-abubakrzakaria-la.json",
+  "linkmin": "https://cdn.jsdelivr.net/gh/fbimposter33-hue/quran-api-by-shuvo@1/editions/ben-abubakrzakaria-la.min.json"
+ },
+ "ben_abubakrzakaria_lad": {
+  "name": "ben-abubakrzakaria-lad",
+  "author": "Abu Bakr Zakaria",
+  "language": "Bengali",
+  "direction": "ltr",
+  "source": "https://qurancomplex.gov.sa/",
+  "comments": "",
+  "link": "https://cdn.jsdelivr.net/gh/fbimposter33-hue/quran-api-by-shuvo@1/editions/ben-abubakrzakaria-lad.json",
+  "linkmin": "https://cdn.jsdelivr.net/gh/fbimposter33-hue/quran-api-by-shuvo@1/editions/ben-abubakrzakaria-lad.min.json"
+ },
+ "ben_uccharon": {
+  "name": "ben-uccharon",
+  "author": "Bengali pronunciation (uccharon) — al_quran dataset by Khalid Hassan",
+  "language": "Bengali",
+  "direction": "ltr",
+  "source": "https://github.com/Khalidhassan3011/al_quran",
+  "comments": "Bengali-script pronunciation of the Arabic text, per ayah. Data from the al_quran package (MIT licence, Copyright (c) 2022 Khalid Hassan); ayahs 26:1 and 26:227, empty in that dataset, filled from the same uccharon text as published by muslimbangla.com/quranbn.com.",
+  "link": "https://cdn.jsdelivr.net/gh/fbimposter33-hue/quran-api-by-shuvo@1/editions/ben-uccharon.json",
+  "linkmin": "https://cdn.jsdelivr.net/gh/fbimposter33-hue/quran-api-by-shuvo@1/editions/ben-uccharon.min.json"
+ }
+}

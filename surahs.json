@@ -1,0 +1,1146 @@
+{
+  "count": 114,
+  "verses": 6236,
+  "surahs": [
+    {
+      "chapter": 1,
+      "name": "Al-Faatiha",
+      "englishname": "The Opening",
+      "arabicname": "ٱلْفَاتِحَةِ",
+      "bengaliname": "ফাতিহা",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 7
+    },
+    {
+      "chapter": 2,
+      "name": "Al-Baqara",
+      "englishname": "The Cow",
+      "arabicname": "البَقَرَةِ",
+      "bengaliname": "বাকারা",
+      "revelation": "Madina",
+      "revelation_bn": "মাদানি",
+      "verses": 286
+    },
+    {
+      "chapter": 3,
+      "name": "Aal-i-Imraan",
+      "englishname": "The Family of Imraan",
+      "arabicname": "آلِ عِمۡرَانَ",
+      "bengaliname": "আলে ইমরান",
+      "revelation": "Madina",
+      "revelation_bn": "মাদানি",
+      "verses": 200
+    },
+    {
+      "chapter": 4,
+      "name": "An-Nisaa",
+      "englishname": "The Women",
+      "arabicname": "النِّسَاءِ",
+      "bengaliname": "নিসা",
+      "revelation": "Madina",
+      "revelation_bn": "মাদানি",
+      "verses": 176
+    },
+    {
+      "chapter": 5,
+      "name": "Al-Maaida",
+      "englishname": "The Table",
+      "arabicname": "المَائـِدَةِ",
+      "bengaliname": "মায়িদা",
+      "revelation": "Madina",
+      "revelation_bn": "মাদানি",
+      "verses": 120
+    },
+    {
+      "chapter": 6,
+      "name": "Al-An'aam",
+      "englishname": "The Cattle",
+      "arabicname": "الأَنۡعَامِ",
+      "bengaliname": "আনআম",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 165
+    },
+    {
+      "chapter": 7,
+      "name": "Al-A'raaf",
+      "englishname": "The Heights",
+      "arabicname": "الأَعۡرَافِ",
+      "bengaliname": "আরাফ",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 206
+    },
+    {
+      "chapter": 8,
+      "name": "Al-Anfaal",
+      "englishname": "The Spoils of War",
+      "arabicname": "الأَنفَالِ",
+      "bengaliname": "আনফাল",
+      "revelation": "Madina",
+      "revelation_bn": "মাদানি",
+      "verses": 75
+    },
+    {
+      "chapter": 9,
+      "name": "At-Tawba",
+      "englishname": "The Repentance",
+      "arabicname": "التَّوۡبَةِ",
+      "bengaliname": "তাওবা",
+      "revelation": "Madina",
+      "revelation_bn": "মাদানি",
+      "verses": 129
+    },
+    {
+      "chapter": 10,
+      "name": "Yunus",
+      "englishname": "Jonas",
+      "arabicname": "يُونُسَ",
+      "bengaliname": "ইউনুস",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 109
+    },
+    {
+      "chapter": 11,
+      "name": "Hud",
+      "englishname": "Hud",
+      "arabicname": "هُودٍ",
+      "bengaliname": "হুদ",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 123
+    },
+    {
+      "chapter": 12,
+      "name": "Yusuf",
+      "englishname": "Joseph",
+      "arabicname": "يُوسُفَ",
+      "bengaliname": "ইউসুফ",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 111
+    },
+    {
+      "chapter": 13,
+      "name": "Ar-Ra'd",
+      "englishname": "The Thunder",
+      "arabicname": "الرَّعۡدِ",
+      "bengaliname": "রাদ",
+      "revelation": "Madina",
+      "revelation_bn": "মাদানি",
+      "verses": 43
+    },
+    {
+      "chapter": 14,
+      "name": "Ibrahim",
+      "englishname": "Abraham",
+      "arabicname": "إِبۡرَاهِيمَ",
+      "bengaliname": "ইব্রাহিম",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 52
+    },
+    {
+      "chapter": 15,
+      "name": "Al-Hijr",
+      "englishname": "The Rock",
+      "arabicname": "الحِجۡرِ",
+      "bengaliname": "হিজর",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 99
+    },
+    {
+      "chapter": 16,
+      "name": "An-Nahl",
+      "englishname": "The Bee",
+      "arabicname": "النَّحۡلِ",
+      "bengaliname": "নাহল",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 128
+    },
+    {
+      "chapter": 17,
+      "name": "Al-Israa",
+      "englishname": "The Night Journey",
+      "arabicname": "الإِسۡرَاءِ",
+      "bengaliname": "ইসরা",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 111
+    },
+    {
+      "chapter": 18,
+      "name": "Al-Kahf",
+      "englishname": "The Cave",
+      "arabicname": "الكَهۡفِ",
+      "bengaliname": "কাহফ",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 110
+    },
+    {
+      "chapter": 19,
+      "name": "Maryam",
+      "englishname": "Mary",
+      "arabicname": "مَرۡيَمَ",
+      "bengaliname": "মারইয়াম",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 98
+    },
+    {
+      "chapter": 20,
+      "name": "Taa-Haa",
+      "englishname": "Taa-Haa",
+      "arabicname": "طه",
+      "bengaliname": "ত্বা-হা",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 135
+    },
+    {
+      "chapter": 21,
+      "name": "Al-Anbiyaa",
+      "englishname": "The Prophets",
+      "arabicname": "الأَنبِيَاءِ",
+      "bengaliname": "আম্বিয়া",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 112
+    },
+    {
+      "chapter": 22,
+      "name": "Al-Hajj",
+      "englishname": "The Pilgrimage",
+      "arabicname": "الحَجِّ",
+      "bengaliname": "হজ",
+      "revelation": "Madina",
+      "revelation_bn": "মাদানি",
+      "verses": 78
+    },
+    {
+      "chapter": 23,
+      "name": "Al-Muminoon",
+      "englishname": "The Believers",
+      "arabicname": "المُؤۡمِنُونَ",
+      "bengaliname": "মুমিনুন",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 118
+    },
+    {
+      "chapter": 24,
+      "name": "An-Noor",
+      "englishname": "The Light",
+      "arabicname": "النُّورِ",
+      "bengaliname": "নূর",
+      "revelation": "Madina",
+      "revelation_bn": "মাদানি",
+      "verses": 64
+    },
+    {
+      "chapter": 25,
+      "name": "Al-Furqaan",
+      "englishname": "The Criterion",
+      "arabicname": "الفُرۡقَانِ",
+      "bengaliname": "ফুরকান",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 77
+    },
+    {
+      "chapter": 26,
+      "name": "Ash-Shu'araa",
+      "englishname": "The Poets",
+      "arabicname": "الشُّعَرَاءِ",
+      "bengaliname": "শুআরা",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 227
+    },
+    {
+      "chapter": 27,
+      "name": "An-Naml",
+      "englishname": "The Ant",
+      "arabicname": "النَّمۡلِ",
+      "bengaliname": "নামল",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 93
+    },
+    {
+      "chapter": 28,
+      "name": "Al-Qasas",
+      "englishname": "The Stories",
+      "arabicname": "القَصَصِ",
+      "bengaliname": "কাসাস",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 88
+    },
+    {
+      "chapter": 29,
+      "name": "Al-Ankaboot",
+      "englishname": "The Spider",
+      "arabicname": "العَنكَبُوتِ",
+      "bengaliname": "আনকাবুত",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 69
+    },
+    {
+      "chapter": 30,
+      "name": "Ar-Room",
+      "englishname": "The Romans",
+      "arabicname": "الرُّومِ",
+      "bengaliname": "রুম",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 60
+    },
+    {
+      "chapter": 31,
+      "name": "Luqman",
+      "englishname": "Luqman",
+      "arabicname": "لُقۡمَانَ",
+      "bengaliname": "লুকমান",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 34
+    },
+    {
+      "chapter": 32,
+      "name": "As-Sajda",
+      "englishname": "The Prostration",
+      "arabicname": "السَّجۡدَةِ",
+      "bengaliname": "সাজদা",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 30
+    },
+    {
+      "chapter": 33,
+      "name": "Al-Ahzaab",
+      "englishname": "The Clans",
+      "arabicname": "الأَحۡزَابِ",
+      "bengaliname": "আহযাব",
+      "revelation": "Madina",
+      "revelation_bn": "মাদানি",
+      "verses": 73
+    },
+    {
+      "chapter": 34,
+      "name": "Saba",
+      "englishname": "Sheba",
+      "arabicname": "سَبَإٍ",
+      "bengaliname": "সাবা",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 54
+    },
+    {
+      "chapter": 35,
+      "name": "Faatir",
+      "englishname": "The Originator",
+      "arabicname": "فَاطِرٍ",
+      "bengaliname": "ফাতির",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 45
+    },
+    {
+      "chapter": 36,
+      "name": "Yaseen",
+      "englishname": "Yaseen",
+      "arabicname": "يسٓ",
+      "bengaliname": "ইয়াসিন",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 83
+    },
+    {
+      "chapter": 37,
+      "name": "As-Saaffaat",
+      "englishname": "Those drawn up in Ranks",
+      "arabicname": "الصَّافَّاتِ",
+      "bengaliname": "সাফফাত",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 182
+    },
+    {
+      "chapter": 38,
+      "name": "Saad",
+      "englishname": "The letter Saad",
+      "arabicname": "صٓ",
+      "bengaliname": "সোয়াদ",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 88
+    },
+    {
+      "chapter": 39,
+      "name": "Az-Zumar",
+      "englishname": "The Groups",
+      "arabicname": "الزُّمَرِ",
+      "bengaliname": "যুমার",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 75
+    },
+    {
+      "chapter": 40,
+      "name": "Ghafir",
+      "englishname": "The Forgiver",
+      "arabicname": "غَافِرٍ",
+      "bengaliname": "গাফির",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 85
+    },
+    {
+      "chapter": 41,
+      "name": "Fussilat",
+      "englishname": "Explained in detail",
+      "arabicname": "فُصِّلَتۡ",
+      "bengaliname": "ফুসসিলাত",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 54
+    },
+    {
+      "chapter": 42,
+      "name": "Ash-Shura",
+      "englishname": "Consultation",
+      "arabicname": "الشُّورَىٰ",
+      "bengaliname": "শূরা",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 53
+    },
+    {
+      "chapter": 43,
+      "name": "Az-Zukhruf",
+      "englishname": "Ornaments of gold",
+      "arabicname": "الزُّخۡرُفِ",
+      "bengaliname": "যুখরুফ",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 89
+    },
+    {
+      "chapter": 44,
+      "name": "Ad-Dukhaan",
+      "englishname": "The Smoke",
+      "arabicname": "الدُّخَانِ",
+      "bengaliname": "দুখান",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 59
+    },
+    {
+      "chapter": 45,
+      "name": "Al-Jaathiya",
+      "englishname": "Crouching",
+      "arabicname": "الجَاثِيَةِ",
+      "bengaliname": "জাসিয়া",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 37
+    },
+    {
+      "chapter": 46,
+      "name": "Al-Ahqaf",
+      "englishname": "The Dunes",
+      "arabicname": "الأَحۡقَافِ",
+      "bengaliname": "আহকাফ",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 35
+    },
+    {
+      "chapter": 47,
+      "name": "Muhammad",
+      "englishname": "Muhammad",
+      "arabicname": "مُحَمَّدٍ",
+      "bengaliname": "মুহাম্মদ",
+      "revelation": "Madina",
+      "revelation_bn": "মাদানি",
+      "verses": 38
+    },
+    {
+      "chapter": 48,
+      "name": "Al-Fath",
+      "englishname": "The Victory",
+      "arabicname": "الفَتۡحِ",
+      "bengaliname": "ফাতহ",
+      "revelation": "Madina",
+      "revelation_bn": "মাদানি",
+      "verses": 29
+    },
+    {
+      "chapter": 49,
+      "name": "Al-Hujuraat",
+      "englishname": "The Inner Apartments",
+      "arabicname": "الحُجُرَاتِ",
+      "bengaliname": "হুজুরাত",
+      "revelation": "Madina",
+      "revelation_bn": "মাদানি",
+      "verses": 18
+    },
+    {
+      "chapter": 50,
+      "name": "Qaaf",
+      "englishname": "The letter Qaaf",
+      "arabicname": "قٓ",
+      "bengaliname": "কাফ",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 45
+    },
+    {
+      "chapter": 51,
+      "name": "Adh-Dhaariyat",
+      "englishname": "The Winnowing Winds",
+      "arabicname": "الذَّارِيَاتِ",
+      "bengaliname": "যারিয়াত",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 60
+    },
+    {
+      "chapter": 52,
+      "name": "At-Tur",
+      "englishname": "The Mount",
+      "arabicname": "الطُّورِ",
+      "bengaliname": "তূর",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 49
+    },
+    {
+      "chapter": 53,
+      "name": "An-Najm",
+      "englishname": "The Star",
+      "arabicname": "النَّجۡمِ",
+      "bengaliname": "নাজম",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 62
+    },
+    {
+      "chapter": 54,
+      "name": "Al-Qamar",
+      "englishname": "The Moon",
+      "arabicname": "القَمَرِ",
+      "bengaliname": "কামার",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 55
+    },
+    {
+      "chapter": 55,
+      "name": "Ar-Rahmaan",
+      "englishname": "The Beneficent",
+      "arabicname": "الرَّحۡمَٰن",
+      "bengaliname": "রাহমান",
+      "revelation": "Madina",
+      "revelation_bn": "মাদানি",
+      "verses": 78
+    },
+    {
+      "chapter": 56,
+      "name": "Al-Waaqia",
+      "englishname": "The Inevitable",
+      "arabicname": "الوَاقِعَةِ",
+      "bengaliname": "ওয়াকিয়া",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 96
+    },
+    {
+      "chapter": 57,
+      "name": "Al-Hadid",
+      "englishname": "The Iron",
+      "arabicname": "الحَدِيدِ",
+      "bengaliname": "হাদিদ",
+      "revelation": "Madina",
+      "revelation_bn": "মাদানি",
+      "verses": 29
+    },
+    {
+      "chapter": 58,
+      "name": "Al-Mujaadila",
+      "englishname": "The Pleading Woman",
+      "arabicname": "المُجَادلَةِ",
+      "bengaliname": "মুজাদালা",
+      "revelation": "Madina",
+      "revelation_bn": "মাদানি",
+      "verses": 22
+    },
+    {
+      "chapter": 59,
+      "name": "Al-Hashr",
+      "englishname": "The Exile",
+      "arabicname": "الحَشۡرِ",
+      "bengaliname": "হাশর",
+      "revelation": "Madina",
+      "revelation_bn": "মাদানি",
+      "verses": 24
+    },
+    {
+      "chapter": 60,
+      "name": "Al-Mumtahana",
+      "englishname": "She that is to be examined",
+      "arabicname": "المُمۡتَحنَةِ",
+      "bengaliname": "মুমতাহিনা",
+      "revelation": "Madina",
+      "revelation_bn": "মাদানি",
+      "verses": 13
+    },
+    {
+      "chapter": 61,
+      "name": "As-Saff",
+      "englishname": "The Ranks",
+      "arabicname": "الصَّفِّ",
+      "bengaliname": "সাফ",
+      "revelation": "Madina",
+      "revelation_bn": "মাদানি",
+      "verses": 14
+    },
+    {
+      "chapter": 62,
+      "name": "Al-Jumu'a",
+      "englishname": "Friday",
+      "arabicname": "الجُمُعَةِ",
+      "bengaliname": "জুমুআ",
+      "revelation": "Madina",
+      "revelation_bn": "মাদানি",
+      "verses": 11
+    },
+    {
+      "chapter": 63,
+      "name": "Al-Munaafiqoon",
+      "englishname": "The Hypocrites",
+      "arabicname": "المُنَافِقُونَ",
+      "bengaliname": "মুনাফিকুন",
+      "revelation": "Madina",
+      "revelation_bn": "মাদানি",
+      "verses": 11
+    },
+    {
+      "chapter": 64,
+      "name": "At-Taghaabun",
+      "englishname": "Mutual Disillusion",
+      "arabicname": "التَّغَابُنِ",
+      "bengaliname": "তাগাবুন",
+      "revelation": "Madina",
+      "revelation_bn": "মাদানি",
+      "verses": 18
+    },
+    {
+      "chapter": 65,
+      "name": "At-Talaaq",
+      "englishname": "Divorce",
+      "arabicname": "الطَّلَاقِ",
+      "bengaliname": "তালাক",
+      "revelation": "Madina",
+      "revelation_bn": "মাদানি",
+      "verses": 12
+    },
+    {
+      "chapter": 66,
+      "name": "At-Tahrim",
+      "englishname": "The Prohibition",
+      "arabicname": "التَّحۡرِيمِ",
+      "bengaliname": "তাহরিম",
+      "revelation": "Madina",
+      "revelation_bn": "মাদানি",
+      "verses": 12
+    },
+    {
+      "chapter": 67,
+      "name": "Al-Mulk",
+      "englishname": "The Sovereignty",
+      "arabicname": "المُلۡكِ",
+      "bengaliname": "মুলক",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 30
+    },
+    {
+      "chapter": 68,
+      "name": "Al-Qalam",
+      "englishname": "The Pen",
+      "arabicname": "القَلَمِ",
+      "bengaliname": "কালাম",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 52
+    },
+    {
+      "chapter": 69,
+      "name": "Al-Haaqqa",
+      "englishname": "The Reality",
+      "arabicname": "الحَاقَّةِ",
+      "bengaliname": "হাক্কা",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 52
+    },
+    {
+      "chapter": 70,
+      "name": "Al-Ma'aarij",
+      "englishname": "The Ascending Stairways",
+      "arabicname": "المَعَارِجِ",
+      "bengaliname": "মাআরিজ",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 44
+    },
+    {
+      "chapter": 71,
+      "name": "Nooh",
+      "englishname": "Noah",
+      "arabicname": "نُوحٍ",
+      "bengaliname": "নূহ",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 28
+    },
+    {
+      "chapter": 72,
+      "name": "Al-Jinn",
+      "englishname": "The Jinn",
+      "arabicname": "الجِنِّ",
+      "bengaliname": "জিন",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 28
+    },
+    {
+      "chapter": 73,
+      "name": "Al-Muzzammil",
+      "englishname": "The Enshrouded One",
+      "arabicname": "المُزَّمِّلِ",
+      "bengaliname": "মুযযাম্মিল",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 20
+    },
+    {
+      "chapter": 74,
+      "name": "Al-Muddaththir",
+      "englishname": "The Cloaked One",
+      "arabicname": "المُدَّثِّرِ",
+      "bengaliname": "মুদ্দাসসির",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 56
+    },
+    {
+      "chapter": 75,
+      "name": "Al-Qiyaama",
+      "englishname": "The Resurrection",
+      "arabicname": "القِيَامَةِ",
+      "bengaliname": "কিয়ামা",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 40
+    },
+    {
+      "chapter": 76,
+      "name": "Al-Insaan",
+      "englishname": "Man",
+      "arabicname": "الإِنسَانِ",
+      "bengaliname": "ইনসান",
+      "revelation": "Madina",
+      "revelation_bn": "মাদানি",
+      "verses": 31
+    },
+    {
+      "chapter": 77,
+      "name": "Al-Mursalaat",
+      "englishname": "The Emissaries",
+      "arabicname": "المُرۡسَلَاتِ",
+      "bengaliname": "মুরসালাত",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 50
+    },
+    {
+      "chapter": 78,
+      "name": "An-Naba",
+      "englishname": "The Announcement",
+      "arabicname": "النَّبَإِ",
+      "bengaliname": "নাবা",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 40
+    },
+    {
+      "chapter": 79,
+      "name": "An-Naazi'aat",
+      "englishname": "Those who drag forth",
+      "arabicname": "النَّازِعَاتِ",
+      "bengaliname": "নাযিয়াত",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 46
+    },
+    {
+      "chapter": 80,
+      "name": "Abasa",
+      "englishname": "He frowned",
+      "arabicname": "عَبَسَ",
+      "bengaliname": "আবাসা",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 42
+    },
+    {
+      "chapter": 81,
+      "name": "At-Takwir",
+      "englishname": "The Overthrowing",
+      "arabicname": "التَّكۡوِيرِ",
+      "bengaliname": "তাকবির",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 29
+    },
+    {
+      "chapter": 82,
+      "name": "Al-Infitaar",
+      "englishname": "The Cleaving",
+      "arabicname": "الانفِطَارِ",
+      "bengaliname": "ইনফিতার",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 19
+    },
+    {
+      "chapter": 83,
+      "name": "Al-Mutaffifin",
+      "englishname": "Defrauding",
+      "arabicname": "المُطَفِّفِينَ",
+      "bengaliname": "মুতাফফিফিন",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 36
+    },
+    {
+      "chapter": 84,
+      "name": "Al-Inshiqaaq",
+      "englishname": "The Splitting Open",
+      "arabicname": "الانشِقَاقِ",
+      "bengaliname": "ইনশিকাক",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 25
+    },
+    {
+      "chapter": 85,
+      "name": "Al-Burooj",
+      "englishname": "The Constellations",
+      "arabicname": "البُرُوجِ",
+      "bengaliname": "বুরুজ",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 22
+    },
+    {
+      "chapter": 86,
+      "name": "At-Taariq",
+      "englishname": "The Morning Star",
+      "arabicname": "الطَّارِقِ",
+      "bengaliname": "তারিক",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 17
+    },
+    {
+      "chapter": 87,
+      "name": "Al-A'laa",
+      "englishname": "The Most High",
+      "arabicname": "الأَعۡلَىٰ",
+      "bengaliname": "আ'লা",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 19
+    },
+    {
+      "chapter": 88,
+      "name": "Al-Ghaashiya",
+      "englishname": "The Overwhelming",
+      "arabicname": "الغَاشِيَةِ",
+      "bengaliname": "গাশিয়া",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 26
+    },
+    {
+      "chapter": 89,
+      "name": "Al-Fajr",
+      "englishname": "The Dawn",
+      "arabicname": "الفَجۡرِ",
+      "bengaliname": "ফাজর",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 30
+    },
+    {
+      "chapter": 90,
+      "name": "Al-Balad",
+      "englishname": "The City",
+      "arabicname": "البَلَدِ",
+      "bengaliname": "বালাদ",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 20
+    },
+    {
+      "chapter": 91,
+      "name": "Ash-Shams",
+      "englishname": "The Sun",
+      "arabicname": "الشَّمۡسِ",
+      "bengaliname": "শামস",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 15
+    },
+    {
+      "chapter": 92,
+      "name": "Al-Lail",
+      "englishname": "The Night",
+      "arabicname": "اللَّيۡلِ",
+      "bengaliname": "লাইল",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 21
+    },
+    {
+      "chapter": 93,
+      "name": "Ad-Dhuhaa",
+      "englishname": "The Morning Hours",
+      "arabicname": "الضُّحَىٰ",
+      "bengaliname": "দুহা",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 11
+    },
+    {
+      "chapter": 94,
+      "name": "Ash-Sharh",
+      "englishname": "The Consolation",
+      "arabicname": "الشَّرۡحِ",
+      "bengaliname": "শারহ",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 8
+    },
+    {
+      "chapter": 95,
+      "name": "At-Tin",
+      "englishname": "The Fig",
+      "arabicname": "التِّينِ",
+      "bengaliname": "তীন",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 8
+    },
+    {
+      "chapter": 96,
+      "name": "Al-Alaq",
+      "englishname": "The Clot",
+      "arabicname": "العَلَقِ",
+      "bengaliname": "আলাক",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 19
+    },
+    {
+      "chapter": 97,
+      "name": "Al-Qadr",
+      "englishname": "The Power, Fate",
+      "arabicname": "القَدۡرِ",
+      "bengaliname": "কদর",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 5
+    },
+    {
+      "chapter": 98,
+      "name": "Al-Bayyina",
+      "englishname": "The Evidence",
+      "arabicname": "البَيِّنَةِ",
+      "bengaliname": "বাইয়িনা",
+      "revelation": "Madina",
+      "revelation_bn": "মাদানি",
+      "verses": 8
+    },
+    {
+      "chapter": 99,
+      "name": "Az-Zalzala",
+      "englishname": "The Earthquake",
+      "arabicname": "الزَّلۡزَلَةِ",
+      "bengaliname": "যিলযাল",
+      "revelation": "Madina",
+      "revelation_bn": "মাদানি",
+      "verses": 8
+    },
+    {
+      "chapter": 100,
+      "name": "Al-Aadiyaat",
+      "englishname": "The Chargers",
+      "arabicname": "العَادِيَاتِ",
+      "bengaliname": "আদিয়াত",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 11
+    },
+    {
+      "chapter": 101,
+      "name": "Al-Qaari'a",
+      "englishname": "The Calamity",
+      "arabicname": "القَارِعَةِ",
+      "bengaliname": "কারিয়া",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 11
+    },
+    {
+      "chapter": 102,
+      "name": "At-Takaathur",
+      "englishname": "Competition",
+      "arabicname": "التَّكَاثُرِ",
+      "bengaliname": "তাকাসুর",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 8
+    },
+    {
+      "chapter": 103,
+      "name": "Al-Asr",
+      "englishname": "The Declining Day, Epoch",
+      "arabicname": "العَصۡرِ",
+      "bengaliname": "আসর",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 3
+    },
+    {
+      "chapter": 104,
+      "name": "Al-Humaza",
+      "englishname": "The Traducer",
+      "arabicname": "الهُمَزَةِ",
+      "bengaliname": "হুমাযা",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 9
+    },
+    {
+      "chapter": 105,
+      "name": "Al-Fil",
+      "englishname": "The Elephant",
+      "arabicname": "الفِيلِ",
+      "bengaliname": "ফীল",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 5
+    },
+    {
+      "chapter": 106,
+      "name": "Quraish",
+      "englishname": "Quraysh",
+      "arabicname": "قُرَيۡشٍ",
+      "bengaliname": "কুরাইশ",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 4
+    },
+    {
+      "chapter": 107,
+      "name": "Al-Maa'un",
+      "englishname": "Almsgiving",
+      "arabicname": "المَاعُونِ",
+      "bengaliname": "মাউন",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 7
+    },
+    {
+      "chapter": 108,
+      "name": "Al-Kawthar",
+      "englishname": "Abundance",
+      "arabicname": "الكَوۡثَرِ",
+      "bengaliname": "কাওসার",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 3
+    },
+    {
+      "chapter": 109,
+      "name": "Al-Kaafiroon",
+      "englishname": "The Disbelievers",
+      "arabicname": "الكَافِرُونَ",
+      "bengaliname": "কাফিরুন",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 6
+    },
+    {
+      "chapter": 110,
+      "name": "An-Nasr",
+      "englishname": "Divine Support",
+      "arabicname": "النَّصۡرِ",
+      "bengaliname": "নাসর",
+      "revelation": "Madina",
+      "revelation_bn": "মাদানি",
+      "verses": 3
+    },
+    {
+      "chapter": 111,
+      "name": "Al-Masad",
+      "englishname": "The Palm Fibre",
+      "arabicname": "المَسَدِ",
+      "bengaliname": "লাহাব",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 5
+    },
+    {
+      "chapter": 112,
+      "name": "Al-Ikhlaas",
+      "englishname": "Sincerity",
+      "arabicname": "الإِخۡلَاصِ",
+      "bengaliname": "ইখলাস",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 4
+    },
+    {
+      "chapter": 113,
+      "name": "Al-Falaq",
+      "englishname": "The Dawn",
+      "arabicname": "الفَلَقِ",
+      "bengaliname": "ফালাক",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 5
+    },
+    {
+      "chapter": 114,
+      "name": "An-Naas",
+      "englishname": "Mankind",
+      "arabicname": "النَّاسِ",
+      "bengaliname": "নাস",
+      "revelation": "Mecca",
+      "revelation_bn": "মক্কি",
+      "verses": 6
+    }
+  ]
+}
